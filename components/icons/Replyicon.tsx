@@ -1,0 +1,11 @@
+import React from 'react';
+import type { SvgProps } from 'react-native-svg';
+import Svg, { Path } from 'react-native-svg';
+
+export const ReplyIcon = (props: SvgProps) => {
+  return (
+    <Svg width="18" height="14" viewBox="0 0 18 14" fill="none" {...props}>
+        <Path d="M16 14V10C16 9.16667 15.7083 8.45833 15.125 7.875C14.5417 7.29167 13.8333 7 13 7H3.825L7.425 10.6L6 12L0 6L6 0L7.425 1.4L3.825 5H13C14.3833 5 15.5625 5.4875 16.5375 6.4625C17.5125 7.4375 18 8.61667 18 10V14H16Z" fill="#F7F7F7"/>
+    </Svg>
+  );
+};

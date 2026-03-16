@@ -1,0 +1,1 @@
+declare module '@itenl/react-native-scrollable-tabview';

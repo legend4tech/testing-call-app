@@ -1,0 +1,143 @@
+{
+  "expo": {
+    "name": "KudiCall",
+    "slug": "kudicall",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/oncallicon.png",
+    "scheme": "kudicall",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "entitlements": {
+        "aps-environment": "development"
+      },
+      "supportsTablet": true,
+      "bundleIdentifier": "com.sundaydavid.kudicall",
+      "buildNumber": "1",
+      "googleServicesFile": "./certificates/GoogleService-Info.plist",
+      "infoPlist": {
+        "NSContactsUsageDescription": "We need access to your contacts to help you connect and communicate easily with your friends and service providers.",
+        "NSLocationWhenInUseUsageDescription": "We use your location to set your store's address.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "We use your location to set your store's address.",
+        "NSPhotoLibraryUsageDescription": "We need access to your photo library to select photos.",
+        "UIBackgroundModes": [
+          "audio",
+          "remote-notification",
+          "voip"
+        ],
+        "NSCameraUsageDescription": "KudiCall needs access to your camera to enable video calls.",
+        "NSMicrophoneUsageDescription": "KudiCall needs access to your microphone to enable audio and video calls.",
+        "NSSpeechRecognitionUsageDescription": "KudiCall wants to securely recognize your speech for voice commands and transcription.",
+        "NSBluetoothAlwaysUsageDescription": "KudiCall needs access to Bluetooth to connect to Bluetooth devices for calls.",
+        "NSBluetoothPeripheralUsageDescription": "KudiCall needs access to  Bluetooth to connect to Bluetooth devices for calls."
+      },
+      "icon": "./assets/images/logi.png",
+      "bitcode": false
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/logi.png",
+        "backgroundColor": "#000000"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.sundaydavid.kudicall",
+      "googleServicesFile": "./certificates/google-services.json",
+      "permissions": [
+        "CAMERA",
+        "RECORD_AUDIO",
+        "READ_MEDIA_IMAGES",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_NETWORK_STATE",
+        "android.permission.CAMERA",
+        "android.permission.INTERNET",
+        "android.permission.MODIFY_AUDIO_SETTINGS",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.WAKE_LOCK",
+        "android.permission.BLUETOOTH",
+        "android.permission.POST_NOTIFICATIONS",
+        "android.permission.USE_FULL_SCREEN_INTENT",
+        "android.permission.FOREGROUND_SERVICE_PHONE_CALL",
+        "android.permission.DISABLE_KEYGUARD"
+      ],
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyDDPYEQ1wxLc9jdX-9FWrzTeyFtp5ku-9U"
+        }
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/logi.png"
+    },
+    "plugins": [
+      "expo-router",
+      "./plugins/withHermesScriptFix",
+      "./plugins/withDisableScriptSandbox",
+      "./plugins/withVoIPPushNotifications",
+      "@react-native-firebase/app",
+      "@react-native-firebase/messaging",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/images/logi.png",
+          "color": "#000000",
+          "sounds": [],
+          "mode": "production"
+        }
+      ],
+      "@livekit/react-native-expo-plugin",
+      [
+        "react-native-full-screen-notification-incoming-call",
+        {
+          "statusBarColor": "#0B5297"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow $(PRODUCT_NAME) to access your photos",
+          "cameraPermission": "Allow $(PRODUCT_NAME) to access your camera"
+        }
+      ],
+      [
+        "expo-video",
+        {
+          "supportsBackgroundPlayback": true,
+          "supportsPictureInPicture": true
+        }
+      ],
+      "expo-web-browser",
+      "expo-secure-store",
+      "expo-font",
+      "expo-localization",
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "Allow KudiCall to access your microphone."
+        }
+      ],
+      [
+        "@react-native-voice/voice",
+        {
+          "microphonePermission": "Allow KudiCall to access your microphone",
+          "speechRecognitionPermission": "Allow KudiCall to securely recognize user speech"
+        }
+      ],
+      "expo-sqlite"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "9d130621-9a06-4102-919e-318206f029a0"
+      }
+    },
+    "owner": "sayhitobona"
+  }
+}

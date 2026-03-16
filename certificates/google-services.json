@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "711153277746",
+    "project_id": "oncall-27575",
+    "storage_bucket": "oncall-27575.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:711153277746:android:d1de9870a5655335a3152b",
+        "android_client_info": {
+          "package_name": "com.sundaydavid.kudicall"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB3ntzRBj8qFqaAkwi-DomUWCRofxlRcrw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
